@@ -1,11 +1,30 @@
 .reivew {
     width: 90%;
     height: 80vh;
-    border: 3px solid black;
+    background-color: #53d07e8b;
     border-radius: 8px;
     margin: 0 auto;
     margin-top: 40px;
     display: flex;
     justify-content: center;
     align-items: center;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.groupButton {
+    width: 50%;
+    height: 13%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.groupButton button {
+    background-color: rgb(77, 77, 185);
+    width: 26%;
+    height: 90%;
+    border: none;
+    border-radius: 6px;
+    box-shadow: 2px 18px 50px #000;
 }
