@@ -1,8 +1,12 @@
-import Header from './head.js';
+import Header from './head.tsx';
+import Reivew from './Reivew.tsx';
 
 function App() {
     return (
-        <Header />
+        <>
+            <Header />
+            <Reivew />
+        </>
     );
 }
 
