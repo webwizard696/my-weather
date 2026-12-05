@@ -1,7 +1,7 @@
 .reivew {
-    width: 90%;
+    width: 80%;
     height: 80vh;
-    background-color: #53d07e8b;
+    background-color: #808080;
     border-radius: 8px;
     margin: 0 auto;
     margin-top: 40px;
@@ -10,21 +10,27 @@
     align-items: center;
     flex-direction: column;
     gap: 8px;
+    padding: 20px;
 }
 
 .groupButton {
-    width: 50%;
+    width: 40%;
     height: 13%;
     display: flex;
     align-items: center;
-    justify-content: space-between;
+    justify-content: center;
+    gap: 180px;
 }
 
-.groupButton button {
-    background-color: rgb(77, 77, 185);
-    width: 26%;
-    height: 90%;
+.styleButtomlight {
+    width: 30%;
+    height: 80%;
     border: none;
-    border-radius: 6px;
-    box-shadow: 2px 18px 50px #000;
+    border-radius: 4px;
+    box-shadow: 0 0 6px #000;
+}
+
+.styleButtomDarck {
+    background-color: #212e3e;
+    box-shadow: 0 0 6px #ffffff;
 }
