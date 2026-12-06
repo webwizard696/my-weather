@@ -7,6 +7,20 @@ header {
     box-shadow: 4px 1px 30px #00BFFF;
 }
 
+.imgAndClock {
+    width: 15.5%;
+    height: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.imgAndClock p {
+    font-size: 17px;
+    font-weight: 600;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
 .moonAndSun {
     width: 55px;
     height: 55px;
