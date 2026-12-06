@@ -6,3 +6,26 @@ header {
     background-color: #00BFFF;
     box-shadow: 4px 1px 30px #00BFFF;
 }
+
+.moonAndSun {
+    width: 55px;
+    height: 55px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.moonAndSun img {
+    width: 150px;
+    height: 150px;
+}@media (max-width: 768px) {
+    .moonAndSun img {
+        width: 120px;
+        height: 120px;
+    }
+}@media (max-width: 480px) {
+    .moonAndSun img {
+        width: 100px;
+        height: 100px;
+    }
+}
