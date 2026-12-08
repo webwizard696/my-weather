@@ -5,6 +5,8 @@ header {
     height: 55px;
     background-color: #00BFFF;
     box-shadow: 4px 1px 30px #00BFFF;
+    position: relative;
+    z-index: 1000;
 }
 
 .imgAndClock {
