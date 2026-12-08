@@ -7,6 +7,9 @@ header {
     box-shadow: 4px 1px 30px #00BFFF;
     position: relative;
     z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
 }
 
 .imgAndClock {
@@ -44,4 +47,18 @@ header {
         width: 100px;
         height: 100px;
     }
+}
+
+.hamburger {
+    width: 5%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 1%;
+}
+
+.hamburger .hamburgerIcon{
+    width:  60%;
+    height: 60%;
 }

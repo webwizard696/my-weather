@@ -2,6 +2,7 @@ import './header.css';
 import sun from '../public/sun.png';
 import moon from '../public/moon.png';
 import { useState, useEffect } from 'react';
+import { GiHamburgerMenu } from 'react-icons/gi';
 
 function Head() {
     const [currentTime, setTime] = useState(new Date());
@@ -33,6 +34,7 @@ function Head() {
                 </div>
                 <p className='clock'>{formatHours12}:{formatMinutes}:{formatSeconds} {ampm}</p>
             </div>
+            <div className="hamburger"><GiHamburgerMenu className='hamburgerIcon' size={24} /></div>
         </header>
     );
 }
