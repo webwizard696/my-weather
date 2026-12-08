@@ -15,7 +15,6 @@ function Head() {
     const minutes = currentTime.getMinutes();
     const seconds = currentTime.getSeconds();
 
-    const formatHours = hours.toString().padStart(2, '0');
     const formatMinutes = minutes.toString().padStart(2, '0');
     const formatSeconds = seconds.toString().padStart(2, '0');
 
@@ -23,11 +22,14 @@ function Head() {
     const hours12 = hours % 12 || 12;
     const formatHours12 = hours12.toString().padStart(2, '0');
 
+    const isDay = hours >= 6 && hours < 18;
+    const setIcon = isDay ? moon : sun;
+
     return(
         <header>
             <div className="imgAndClock">
                 <div className="moonAndSun">
-                    <img src={sun} alt="sun" />
+                    <img src={setIcon} alt={isDay ? 'sun' : 'moon'} />
                 </div>
                 <p className='clock'>{formatHours12}:{formatMinutes}:{formatSeconds} {ampm}</p>
             </div>
