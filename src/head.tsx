@@ -26,7 +26,14 @@ function Head() {
     const isDay = hours >= 6 && hours < 18;
     const setIcon = isDay ? moon : sun;
 
+    const [isOpen, open] = useState(false);
+    const menu = () => {
+        open(!isOpen);
+    }
+
+
     return(
+        <>
         <header>
             <div className="imgAndClock">
                 <div className="moonAndSun">
@@ -34,8 +41,15 @@ function Head() {
                 </div>
                 <p className='clock'>{formatHours12}:{formatMinutes}:{formatSeconds} {ampm}</p>
             </div>
-            <div className="hamburger"><GiHamburgerMenu className='hamburgerIcon' size={24} /></div>
+            <div className="hamburger"><GiHamburgerMenu className='hamburgerIcon' size={24} onClick={menu} /></div>
         </header>
+
+        <div className={`hidden ${isOpen ? 'show' : ''}`}>
+            <p>hello</p>
+            <p>hello</p>
+            <p>hello</p>
+        </div>
+        </>
     );
 }
 
