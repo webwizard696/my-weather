@@ -3,7 +3,7 @@ import sun from '../public/sun.png';
 import moon from '../public/moon.png';
 import { useState, useEffect } from 'react';
 import { GiHamburgerMenu } from 'react-icons/gi';
-import { FaTelegram, FaInstagram, FaGithub } from 'react-icons/fa';
+import { FaTelegram, FaInstagram, FaGithub, FaPhone } from 'react-icons/fa';
 import { BiLogoGmail } from 'react-icons/bi';
 
 function Head() {
@@ -67,6 +67,7 @@ function Head() {
                     <strong>Instagram</strong>
                 </div>
             </div>
+            <button>Phone number <FaPhone size={17} /></button>
         </div>
         </>
     );
