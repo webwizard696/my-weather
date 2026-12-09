@@ -47,17 +47,18 @@ function Head() {
         </header>
 
         <div className={`hidden ${isOpen ? 'show' : ''}`}>
-        <ul>
-            <div className='ContactUs'>
-                <p>Contact us</p>
+            <div className="leftColumn">
+                <a href="https://t.me/Nrrrafj"><FaTelegram className='icon' size={35} /></a>
+                <strong>Telegram</strong>
+                <a href="mailto:web.wizard.696@gmail.com"><BiLogoGmail className='icon' size={35} /></a>
+                <strong>Email</strong>
             </div>
-            <div className='icon'>
-                    <li><a href="https://t.me/Nrrrafj"><FaTelegram className='icon' size={35} /><strong>Telegram</strong></a></li>
-                    <li><a href="mailto:web.wizard.696@gmail.com"><BiLogoGmail className='icon' size={35} /><strong>Email</strong></a></li>
-                    <li><a href="https://github.com/webwizard696"><FaGithub className='icon' size={35} /><strong>Github</strong></a></li>
-                    <li><a href="http://instagram.com/hamze1010100011"><FaInstagram className='icon' size={35} /><strong>Instagram</strong></a></li>
+            <div className="rightColumn">
+                <a href="https://github.com/webwizard696"><FaGithub className='icon' size={35} /></a>
+                <strong>Github</strong>
+                <a href="http://instagram.com/hamze1010100011"><FaInstagram className='icon' size={35} /></a>
+                <strong>Instagram</strong>
             </div>
-        </ul>
         </div>
         </>
     );

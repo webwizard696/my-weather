@@ -65,22 +65,31 @@ header {
 
 .hidden {
     position: fixed;
-    left: -422px;
+    left: -424px;
     width: 380px;
     height: 75vh;
     color: #ffffff;
     z-index: 1100;
     padding: 80px 20px 30px;
     box-shadow: 4px 0 25px rgba(76, 31, 180, 0.79);
-    transition: left 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+    transition: left 1s cubic-bezier(0.4, 0, 0.2, 1);
     display: flex;
-    flex-direction: column;
     top: 40px;
+    border-radius: 100px;
+    border: 2px solid #00BFFF;
 
     background-color: #00bfffa4;
     backdrop-filter: blur(50px);-webkit-backdrop-filter: blur(50px);
-    border: 2px solid #00BFFF;
-    border-radius: 100px;
 }.hidden.show {
     left: 20px;
+}
+
+.leftColumn {
+    width: 50%;
+    background-color: brown;
+    display: flex;
+    flex-direction: column;
+    height: 50%;
+    justify-content: space-between;
+    align-items: center;
 }
