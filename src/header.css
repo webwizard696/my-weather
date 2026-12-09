@@ -78,6 +78,8 @@ header {
     border-radius: 100px;
     border: 2px solid #00BFFF;
     flex-wrap: wrap;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 14pX;
 
     background-color: #00bfffa4;
     backdrop-filter: blur(50px);-webkit-backdrop-filter: blur(50px);
@@ -103,9 +105,15 @@ header {
     flex-direction: column;
     border-radius: 14px;
     background-color: #0f172a;
+    transition: all 0.8s ease;
+}.iconSTR:active {
+    background-color: #1a73e8;
+    transform: scale(0.8);
+}.iconSTR:hover {
+    transform: scale(1.05);
 }
 
-.hidden button {
+.phoneButton {
     width: 80%;
     height: 10%;
     flex-basis: 80%;
@@ -115,11 +123,22 @@ header {
     background-color: #000000;
     border-radius: 80px;
     font-size: 15px;
-    font-weight: 600;
+    font-weight: 700;
     color: #ffffffdd;
     box-shadow: 0px 0px 60px #000000;
     display: flex;
     align-items: center;
     justify-content: center;
     gap: 7px;
+    cursor: pointer;
+    transition: all 0.8s ease;
+    text-decoration: none;
+}
+.phoneButton:hover {
+    background-color: #1a1a1a;
+    transform: scale(1.02);
+}
+.phoneButton:active {
+    background-color: #1a73e8;
+    transform: scale(0.8);
 }

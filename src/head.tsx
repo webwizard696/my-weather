@@ -67,7 +67,7 @@ function Head() {
                     <strong>Instagram</strong>
                 </div>
             </div>
-            <button>Phone number <FaPhone size={17} /></button>
+        <a href="tel:09968754388" className='phoneButton'>Phone number <FaPhone size={17} /></a>
         </div>
         </>
     );
