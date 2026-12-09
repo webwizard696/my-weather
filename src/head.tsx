@@ -3,6 +3,8 @@ import sun from '../public/sun.png';
 import moon from '../public/moon.png';
 import { useState, useEffect } from 'react';
 import { GiHamburgerMenu } from 'react-icons/gi';
+import { FaTelegram, FaInstagram, FaGithub } from 'react-icons/fa';
+import { BiLogoGmail } from 'react-icons/bi';
 
 function Head() {
     const [currentTime, setTime] = useState(new Date());
@@ -45,9 +47,17 @@ function Head() {
         </header>
 
         <div className={`hidden ${isOpen ? 'show' : ''}`}>
-            <p>hello</p>
-            <p>hello</p>
-            <p>hello</p>
+        <ul>
+            <div className='ContactUs'>
+                <p>Contact us</p>
+            </div>
+            <div className='icon'>
+                    <li><a href="https://t.me/Nrrrafj"><FaTelegram className='icon' size={35} /><strong>Telegram</strong></a></li>
+                    <li><a href="mailto:web.wizard.696@gmail.com"><BiLogoGmail className='icon' size={35} /><strong>Email</strong></a></li>
+                    <li><a href="https://github.com/webwizard696"><FaGithub className='icon' size={35} /><strong>Github</strong></a></li>
+                    <li><a href="http://instagram.com/hamze1010100011"><FaInstagram className='icon' size={35} /><strong>Instagram</strong></a></li>
+            </div>
+        </ul>
         </div>
         </>
     );
