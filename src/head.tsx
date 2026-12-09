@@ -47,17 +47,25 @@ function Head() {
         </header>
 
         <div className={`hidden ${isOpen ? 'show' : ''}`}>
-            <div className="leftColumn">
-                <a href="https://t.me/Nrrrafj"><FaTelegram className='icon' size={35} /></a>
-                <strong>Telegram</strong>
-                <a href="mailto:web.wizard.696@gmail.com"><BiLogoGmail className='icon' size={35} /></a>
-                <strong>Email</strong>
+            <div className="Column">
+                <div className="iconSTR">
+                    <a href="https://t.me/Nrrrafj"><FaTelegram className='icon' size={60} color='#0088cc' /></a>
+                    <strong>Telegram</strong>
+                </div>
+                <div className="iconSTR">
+                    <a href="mailto:web.wizard.696@gmail.com"><BiLogoGmail className='icon' size={60} color='#f1f5f9' /></a>
+                    <strong>Email</strong>
+                </div>
             </div>
-            <div className="rightColumn">
-                <a href="https://github.com/webwizard696"><FaGithub className='icon' size={35} /></a>
-                <strong>Github</strong>
-                <a href="http://instagram.com/hamze1010100011"><FaInstagram className='icon' size={35} /></a>
-                <strong>Instagram</strong>
+            <div className="Column">
+                <div className="iconSTR">
+                    <a href="https://github.com/webwizard696"><FaGithub className='icon' size={60} color='#a855f7' /></a>
+                    <strong>Github</strong>
+                </div>
+                <div className="iconSTR">
+                    <a href="http://instagram.com/hamze1010100011"><FaInstagram className='icon' size={60} color='#fbbf24' /></a>
+                    <strong>Instagram</strong>
+                </div>
             </div>
         </div>
         </>
