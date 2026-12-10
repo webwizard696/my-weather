@@ -1,6 +1,6 @@
 .reivew {
     width: 100%;
-    height: 93vh;
+    height: 100vh;
     background-color: #808080;
     margin: 0 auto;
     display: flex;
@@ -20,7 +20,7 @@
     top: 0;
     left: 0;
     width: 100%;
-    height: 93vh;
+    height: 100vh;
     background: rgba(0, 0, 0, 0.593);
     z-index: 1;
 }
