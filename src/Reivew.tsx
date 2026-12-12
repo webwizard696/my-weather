@@ -1,4 +1,5 @@
 import './Reivew.css';
+import UserLocation from './UserLocation';
 
 function Reivew() {
     return(
@@ -6,8 +7,8 @@ function Reivew() {
             <div className="boxFlex">
                 <h1>Please turn on your location or select your city manually</h1>
                 <div className='groupButton'>
-                    <button className='styleButtomDarck styleButtomlight'>your city</button>
-                    <button className='styleButtomlight'>location</button>
+                    <button className='styleButtomDarck'>your city</button>
+                    <UserLocation />
                 </div>
             </div>
         </div>
