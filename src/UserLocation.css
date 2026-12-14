@@ -40,13 +40,29 @@
     display: flex;
     justify-content: space-between;
     align-items: center;
-    /* margin-top: auto; */
 }.ja {
     width: 40%;
     height: 50%;
     border: none;
+    font-size: 16px;
     border-radius: 4px;
     background-color: rgba(29, 184, 34, 0.841);
+    color: #ffffff;
 }.nein {
     background-color: rgba(184, 29, 29, 0.841);
+}
+
+.errorBlack {
+    background-color: #000;
+}
+
+.ok {
+    width: 20%;
+    height: 12%;
+}
+
+.errorP {
+    font-size: 30px;
+    font-weight: 600;
+    color: #f20b0b;
 }

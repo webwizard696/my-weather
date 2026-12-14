@@ -18,7 +18,12 @@ function UserLocation() {
                 {loading ? 'Wird gesucht...' : '📍 Standort finden'}
             </button>
 
-            {error && <p>Fehler: {error}</p>}
+            {error &&
+                <div className='popup errorBlack'>
+                    <p className='errorP'>{error}</p>
+                    <button className='ja ok'>OK</button>
+                </div>
+            }
 
             {data && (
                 <div className='popup'>
