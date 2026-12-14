@@ -7,3 +7,46 @@
     box-shadow: 0 0 6px #000;
     font-size: 16px;
 }
+
+.popup {
+    width: 40%;
+    height: 400px;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: #ffffff;
+    padding: 20px 30px;
+    border-radius: 15px;
+    box-shadow: 0 0 60px rgba(0, 0, 0, 0.723);
+    z-index: 2000;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 65px;
+}
+
+.boxP p {
+    font-size: 20px;
+    font-weight: 600;
+    color: #000000;
+}
+
+.jaOrNein {
+    width: 50%;
+    height: 20%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    /* margin-top: auto; */
+}.ja {
+    width: 40%;
+    height: 50%;
+    border: none;
+    border-radius: 4px;
+    background-color: rgba(29, 184, 34, 0.841);
+}.nein {
+    background-color: rgba(184, 29, 29, 0.841);
+}

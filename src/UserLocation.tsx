@@ -21,9 +21,15 @@ function UserLocation() {
             {error && <p>Fehler: {error}</p>}
 
             {data && (
-                <div>
-                    <p>Sie sind in <strong>{data.city}</strong>.</p>
-                    <p>Land: {data.countryName}</p>
+                <div className='popup'>
+                    <div className='boxP'>  
+                        <p>Sie befinden sich in der Stadt {data.city}</p>
+                        <p>im Land {data.countryName}</p>
+                    </div>
+                    <div className='jaOrNein'>
+                        <button className='ja nein'>Nein</button>
+                        <button className='ja'>Ja</button>
+                    </div>
                 </div>
             )}
         </>
