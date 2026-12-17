@@ -13,8 +13,12 @@ const reload = () => {
         <>
             <button type="button" onClick={() => setShowCity(true)} className="styleButtomDarck">Dein Platz</button>
 
+            { showCity && 
+                <div className='darckBefor'></div>
+            }
+
             { showCity &&
-                <div>
+                <div className='divCity'>
                     <p>000</p>
                 </div>
             }
