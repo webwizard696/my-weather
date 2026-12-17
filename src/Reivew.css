@@ -53,14 +53,3 @@
     z-index: 2;
 }
 
-.styleButtomDarck {
-    background-color: #212e3e;
-    box-shadow: 0 0 6px #ffffff;
-    color: #fff;
-    width: 30%;
-    height: 50px;
-    text-align: center;
-    border: none;
-    border-radius: 4px;
-    font-size: 16px;
-}
