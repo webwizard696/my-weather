@@ -1,39 +1,42 @@
 import './UserLocation.css';
 import { useGeoLocation } from '@bigdatacloudapi/react-reverse-geocode-client';
-
-interface typeData {
-    city? : string;
-    countryName? : string;
-}
+import { useState } from 'react';
 
 function UserLocation() {
-    const { data, loading, error, refresh } = useGeoLocation<typeData>({ 
+    const { data, loading, error, refresh } = useGeoLocation({ 
         manual: true,
         language: 'de' 
     });
 
+    const [showError, setShowError] = useState(true);
+
+    const RefreshLoding = () => {
+    setShowError(true);
+    refresh();
+    };
+
     return (
         <>
-            <button onClick={refresh} disabled={loading} className='styleButtomLight'>
-                {loading ? 'Wird gesucht...' : '📍 Standort finden'}
+            <button onClick={RefreshLoding} disabled={loading} className='styleButtomLight'>
+                {loading ? 'Wird gesucht...' : 'Standort finden'}
             </button>
 
-            {error &&
+            {error && showError && (
                 <div className='popup errorBlack'>
                     <p className='errorP'>{error}</p>
-                    <button className='ja ok'>OK</button>
+                    <button className='ja ok' onClick={() => setShowError(false)}>OK</button>
                 </div>
-            }
+            )}
 
-            {data && (
+            {data && showError && (
                 <div className='popup'>
                     <div className='boxP'>  
                         <p>Sie befinden sich in der Stadt {data.city}</p>
                         <p>im Land {data.countryName}</p>
                     </div>
                     <div className='jaOrNein'>
-                        <button className='ja nein'>Nein</button>
-                        <button className='ja'>Ja</button>
+                        <button className='ja nein' onClick={() => setShowError(false)}>Nein</button>
+                        <button className='ja' onClick={() => setShowError(false)}>Ja</button>
                     </div>
                 </div>
             )}

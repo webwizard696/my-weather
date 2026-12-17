@@ -26,7 +26,7 @@ function Head() {
     const formatHours12 = hours12.toString().padStart(2, '0');
 
     const isDay = hours >= 6 && hours < 18;
-    const setIcon = isDay ? moon : sun;
+    const setIcon = isDay ? sun : moon;
 
     const [isOpen, open] = useState(false);
     const menu = () => {
