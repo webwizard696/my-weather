@@ -5,7 +5,7 @@ function Reivew() {
     return(
         <div className='reivew'>
             <div className="boxFlex">
-                <h1>Please turn on your location or select your city manually</h1>
+                <h1>Bitte aktiviere deinen Standort oder wähle deine Stadt manuell aus</h1>
                 <div className='groupButton'>
                     <button className='styleButtomDarck'>your city</button>
                     <UserLocation />
