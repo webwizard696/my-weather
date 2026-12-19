@@ -44,14 +44,14 @@ const germanCities = [
 
             {showCity &&
                 <div className='divCity'>
-                    <p>Wähle deine Stadt</p>
+                    <p className='textChooseOneItem'>Wähle deine Stadt</p>
 
-                {selectedCity &&(
-                    <p className="selectedCity">
-                        Ausgewählte Stadt: <strong>{selectedCity}</strong>
-                    </p>
-                )}
-                    <div>
+                    {selectedCity &&(
+                        <p className="selectedCity">
+                            Ausgewählte Stadt: <strong>{selectedCity}</strong>
+                        </p>
+                    )}
+                    <div className='boxSearchItem'>
                         <input
                             type="search"
                             value={searchTerm}
@@ -60,16 +60,15 @@ const germanCities = [
                             className='searchInput'
                         />
                         
-            {searchTerm && (
-                <ul className="cityList">
-                    {filterCities.length > 0 ? (
-                        filterCities.map((item) => (
-                            <li key={item} onClick={() => handle(item)} className="cityItem">{item}</li>
-                        ))
-                        ) : (<li className="noResult">Keine Stadt gefunden</li>)
-                    }
-                </ul>
-            )}
+                        {searchTerm && (
+                            <ul className="cityList">
+                                {filterCities.length > 0 ? (
+                                filterCities.map((item) => (
+                                <li key={item} onClick={() => handle(item)} className="cityItem">{item}</li>
+                                ))) : (<li className="noResult">Keine Stadt gefunden</li>)
+                                }
+                            </ul>
+                        )}
                     </div>
                 </div>
             }
