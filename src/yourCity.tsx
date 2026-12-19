@@ -24,43 +24,49 @@ const germanCities = [
     'Siegen', 'Hildesheim', 'Salzgitter', 'Cottbus'
 ];
 
-    // ✅ State برای متن جستجو
     const [searchTerm, setSearchTerm] = useState('');
-    
-    // ✅ State برای شهر انتخاب شده
     const [selectedCity, setSelectedCity] = useState('');
 
-    // ✅ فیلتر کردن شهرها بر اساس متن جستجو
-    const filteredCities = germanCities.filter((city) =>
-        city.toLowerCase().includes(searchTerm.toLowerCase())
+    const filterCities = germanCities.filter((city) =>
+        city.toLowerCase().startsWith(searchTerm.toLowerCase())
     );
 
-    // ✅ وقتی کاربر روی یک شهر کلیک کرد
-    const handleSelectCity = (city: string) => {
+    const handle = (city: string) => {
         setSelectedCity(city);
-        setSearchTerm('');   // خالی کردن جستجو
+        setSearchTerm('');
     };
+
     return (
         <>
             <button type="button" onClick={() => setShowCity(true)} className="styleButtomDarck">Dein Platz</button>
 
-            { showCity && 
-                <div className='darckBefor'></div>
-            }
+            {showCity&& <div className='darckBefor'></div> }
 
-            { showCity &&
+            {showCity &&
                 <div className='divCity'>
                     <p>Wähle deine Stadt</p>
+
+                {selectedCity &&(
+                    <p className="selectedCity">
+                        Ausgewählte Stadt: <strong>{selectedCity}</strong>
+                    </p>
+                )}
                     <div>
-                        <input type="search" value={searchTerm} onChange={(e) => setSearchTerm(e.target.value)} placeholder='stadt suchen...' className='searchInput' />
+                        <input
+                            type="search"
+                            value={searchTerm}
+                            onChange={(X) => setSearchTerm(X.target.value)}
+                            placeholder='stadt suchen...'
+                            className='searchInput'
+                        />
                         
             {searchTerm && (
                 <ul className="cityList">
-                    {filteredCities.length > 0 ? (
-                        filteredCities.map((city) => (
-                            <li key={city} onClick={() => handleSelectCity(city)} className="cityItem">{city}</li>
+                    {filterCities.length > 0 ? (
+                        filterCities.map((item) => (
+                            <li key={item} onClick={() => handle(item)} className="cityItem">{item}</li>
                         ))
-                    ) : (<li className="noResult">Keine Stadt gefunden</li>)
+                        ) : (<li className="noResult">Keine Stadt gefunden</li>)
                     }
                 </ul>
             )}
