@@ -46,11 +46,6 @@ const germanCities = [
                 <div className='divCity'>
                     <p className='textChooseOneItem'>Wähle deine Stadt</p>
 
-                    {selectedCity &&(
-                        <p className="selectedCity">
-                            Ausgewählte Stadt: <strong>{selectedCity}</strong>
-                        </p>
-                    )}
                     <div className='boxSearchItem'>
                         <input
                             type="search"

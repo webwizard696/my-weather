@@ -6,3 +6,5 @@ body {
     background-color: #87cfeb3e;
     direction: ltr;
 }
+
+@import "tailwindcss";

@@ -79,14 +79,40 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    gap: 10px;
+    gap: 15px;
     list-style: none;
     display: flex;
+    flex-wrap: wrap;
+    margin-top: 40px;
 }
 
 .boxSearchItem li {
     font-size: 19px;
-    background-color: #7777774e;
+    background-color: #7777773a;
+    color: #000;
     padding: 10px;
     border-radius: 8px;
+}
+
+.boxSearchItem li:hover {
+    background-color: #00bfff66;
+    box-shadow: 0 0 5px 5px #00BFFF;
+    transition: all 0.3s ease;
+}
+
+.towesButton {
+    width: 80%;
+    height: 150px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.buttonClose {
+    width: 20%;
+    height: 60%;
+    background-color: rgba(255, 0, 0, 0.777);
+    font-size: 17px;
+    border: none;
+    border-radius: 4px;
 }
