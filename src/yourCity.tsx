@@ -46,22 +46,22 @@ const germanCities = [
 
             {showCity &&
                 <div className='w-2/5 h-[600px] p-12 fixed top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 bg-white rounded-2xl z-[2000] flex justify-between items-center flex-col gap-16'>
-                    <p className='textChooseOneItem'>Wähle deine Stadt</p>
+                    <p className='text-3xl text-black font-bold'>Wähle deine Stadt</p>
 
-                    <div className='boxSearchItem'>
+                    <div className='w-[70%] h-screen flex justify-center items-start flex-wrap'>
                         <input
                             type="search"
                             value={searchTerm}
                             onChange={(X) => setSearchTerm(X.target.value)}
                             placeholder='stadt suchen...'
-                            className='searchInput'
+                            className="w-full h-10 py-[10px] px-[15px] border-2 border-solid border-[#00bfff] rounded-[10px] text-[17px] outline-none transition-all duration-500 ease-in-out box-border mx-auto my-0 focus:w-full focus:h-12.5 focus:text-[19px] focus:border-[#0c70f3] focus:shadow-[0_0_5px_5px_rgba(26,115,232,0.484)]"
                         />
                         
                         {searchTerm && (
-                            <ul className="cityList">
+                            <ul className="w-4/5 h-auto flex items-center justify-center gap-4 list-none flex-wrap mt-5">
                                 {filterCities.length > 0 ? (
                                 filterCities.map((item) => (
-                                <li key={item} onClick={() => handle(item)} className="cityItem">{item}</li>
+                                <li key={item} onClick={() => handle(item)} className="text-xl bg-[#777777]/25 text-black p-2.5 rounded-xl hover:bg-[#00bfff66] hover:shadow-[0_0_5px_5px_#00bfff]">{item}</li>
                                 ))) : (<li className="noResult">Keine Stadt gefunden</li>)
                                 }
                             </ul>
