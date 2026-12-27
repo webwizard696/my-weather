@@ -36,14 +36,12 @@ function Head() {
 
     return(
         <>
-        <header>
-            <div className="imgAndClock">
-                <div className="moonAndSun">
-                    <img src={setIcon} alt={isDay ? 'sun' : 'moon'} />
+        <header className="w-full h-12.5 md:h-15 lg:h-15 m-0 p-3 bg-blue-400 shadow[4px_1px_30px_#00BFFF] z-[1000] flex items-center justify-between fixed" >
+                <div className="w-11 h-full items-center justify-center flex">
+                    <img src={setIcon} alt={isDay ? 'sun' : 'moon'} className="w-full h-full"/>
                 </div>
-                <p className='clock'>{formatHours12}:{formatMinutes}:{formatSeconds} {ampm}</p>
-            </div>
-            <div className="hamburger"><GiHamburgerMenu className='hamburgerIcon' size={24} onClick={menu} /></div>
+                <p className="font-semibold text-2xl ">{formatHours12}:{formatMinutes}:{formatSeconds} {ampm}</p>
+            <div className="w-[4%] h-full"><GiHamburgerMenu className="w-full h-full" onClick={menu} /></div>
         </header>
 
         <div className={`hidden ${isOpen ? 'show' : ''}`}>
