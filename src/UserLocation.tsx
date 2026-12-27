@@ -17,7 +17,7 @@ function UserLocation() {
 
     return (
         <>
-            <button onClick={RefreshLoding} disabled={loading} className='styleButtomLight'>
+            <button onClick={RefreshLoding} disabled={loading} className="w-2/5 bg-white h-12 rounded-xl shadow-[0_0_28px_#000] font-medium text-[20px]">
                 {loading ? 'Wird gesucht...' : 'Standort finden'}
             </button>
 

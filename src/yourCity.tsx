@@ -38,12 +38,14 @@ const germanCities = [
 
     return (
         <>
-            <button type="button" onClick={() => setShowCity(true)} className="styleButtomDarck">Dein Platz</button>
+            <button type="button" onClick={() => setShowCity(true)} className="bg-black shadow-[0_0_28px_#fff] text-white w-2/5 h-12 rounded-2xl font-medium text-[20px]">
+                Dein Platz
+            </button>
 
-            {showCity&& <div className='darckBefor'></div> }
+            {showCity&& <div className='w-full h-screen fixed bg-black/60 -translate-x-1/2 -translate-y-1/2 z-[1999] top-1/2 left-1/2'></div> }
 
             {showCity &&
-                <div className='divCity'>
+                <div className='w-2/5 h-[600px] p-12 fixed top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 bg-white rounded-2xl z-[2000] flex justify-between items-center flex-col gap-16'>
                     <p className='textChooseOneItem'>Wähle deine Stadt</p>
 
                     <div className='boxSearchItem'>
