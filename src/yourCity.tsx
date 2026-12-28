@@ -1,4 +1,3 @@
-import './yourCity.css';
 import { useState } from 'react';
 
 function YourCity() {

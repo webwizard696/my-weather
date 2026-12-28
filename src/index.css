@@ -8,3 +8,6 @@ body {
 }
 
 @import "tailwindcss";
+.aTagFooter {
+    @apply text-[#94a3b8] transition-all duration-500 hover:text-[#f83838] hover:-translate-y-1.5 active:-translate-y-3 active:text-[#f83838] 
+}
