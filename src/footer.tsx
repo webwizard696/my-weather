@@ -4,21 +4,21 @@ import webWizard from './assets/webWizard.jpg';
 
 function Footer() {
     return(
-        <footer className='bg-[#0f172a] text-[#0f172a] p-5 text-sm'>
-            <div className='flex justify-between items-center w-4/5 my-0 mx-auto p-1'>
+        <footer className='bg-[#0f172a] text-[#0f172a] lg:p-3 md:h-[130px] text-sm flex justify-center items-center'>
+            <div className='flex justify-between items-center w-11/12'>
                 
                 <div className='w-2/6 h-full flex justify-center items-center'>
-                    <div className='w-1/5 h-1/5 rounded-full border-3 border-solid border-[#94a3b8]'>
+                    <div className='w-2/5 h-1/5 md:rounded-lg border-3 border-solid border-[#94a3b8] lg:rounded-full lg:w-1/5'>
                         <img src={webWizard} className='w-full h-full rounded-full' alt="icon Web Wizard" />
                     </div>
                     <div className="progh">
-                        <p className='text-end text-white'>© 2026 My Weather App</p>
+                        <p className='text-center font-extrabold text-white'>© 2026 My Weather App</p>
                         <hr className='text-[#94a3b8] m-1.5' />
-                        <p className='text-end text-white'>Made with <b className='text-[#f83838]'>love</b> by Web Wizard</p>
+                        <p className='text-white text-center'>Made with <b className='text-[#f83838]'>love</b> by Web Wizard</p>
                     </div>
                 </div>
 
-                <div className='flex justify-between items-center w-[18%] text-[40px]'>
+                <div className='flex justify-between items-center w-[18%] md:w-1/3 lg:w-[15%] text-[40px] md:text-[55px] lg:text-[60px]'>
                     <a href="https://t.me/Nrrrafj" className='aTagFooter'><FaTelegram /></a>
                     <a href="https://github.com/webwizard696" className='aTagFooter'><FaGithub /></a>
                     <a href="mailto:web.wizard.696@gmail.com" className='aTagFooter'><BiLogoGmail /></a>

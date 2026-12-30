@@ -41,7 +41,7 @@ function Head() {
                     <img src={setIcon} alt={isDay ? 'sun' : 'moon'} className="w-full h-full"/>
                 </div>
                 <p className="font-semibold text-2xl ">{formatHours12}:{formatMinutes}:{formatSeconds} {ampm}</p>
-            <div className="w-[4%] h-full"><GiHamburgerMenu className="w-full h-full" onClick={menu} /></div>
+            <div className="w-[5%] h-full"><GiHamburgerMenu className="w-full h-full" onClick={menu} /></div>
         </header>
 
         <div className={`hidden ${isOpen ? 'show' : ''}`}>
