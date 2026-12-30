@@ -1,23 +1,27 @@
 .hidden {
     position: fixed;
     left: -460px;
-    width: 25%;
-    height: 80vh;
+    width: 40%;
+    height: 70vh;
     color: #ffffff;
     z-index: 1100;
     padding: 60px 20px;
     box-shadow: 4px 0 25px rgba(76, 31, 180, 0.79);
     transition: left 1s cubic-bezier(0.4, 0, 0.2, 1);
     display: flex;
-    top: 50px;
+    top: 100px;
     border-radius: 50px;
     border: 2px solid #00BFFF;
     flex-wrap: wrap;
-    font-size: 14pX;
+    font-size: 18pX;
     background-color: #00bfffa4;
     backdrop-filter: blur(50px);-webkit-backdrop-filter: blur(50px);
 }.hidden.show {
     left: 20px;
+}
+
+.icon {
+    font-size: 75px;
 }
 
 .Column {
@@ -73,4 +77,32 @@
 .phoneButton:active {
     background-color: #1a73e8;
     transform: scale(0.8);
+}
+
+@media (min-width: 990px) {
+    .hidden {
+        width: 20%;
+        height: 70vh;
+    }
+}
+
+@media (max-width: 600px) {
+    .hidden {
+        width: 70%;
+        height: 65vh;
+        top: 80px;
+        font-size: 15px;
+    }
+}
+
+@media (max-width: 440px) {
+    .hidden {
+        width: 85%;
+        height: 60vh;
+        top: 50px;
+    }
+
+    .icon {
+        font-size: 50px;
+    }
 }
