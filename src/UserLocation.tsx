@@ -1,5 +1,6 @@
 import { useGeoLocation } from '@bigdatacloudapi/react-reverse-geocode-client';
 import { useState } from 'react';
+import { BsCheck, BsX} from 'react-icons/bs';
 
 function UserLocation() {
     const { data, loading, error, refresh } = useGeoLocation({ 
@@ -39,8 +40,9 @@ function UserLocation() {
                             </p>
                         </div>
 
-                        <div className='w-full h-1/4 flex justify-between items-center'>
-                        <button type="button">000</button><button type="button">000</button>
+                        <div className='w-9/10 h-1/4 flex justify-between items-center my-0 mx-auto'>
+                            <button type="button" className='twoButton border-orange-200 active:bg-orange-300'><BsX size={50} color='#ef4444' /></button>
+                            <button type="button" className='twoButton border-green-200 active:bg-green-300'><BsCheck size={50} color='#ef4444' /></button>
                         </div>
                 </div>
             )}

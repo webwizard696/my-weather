@@ -82,12 +82,12 @@ const germanCities = [
 
                     <div className='w-9/10 h-auto flex justify-between items-center'>
                         {!selectedCity && (
-                        <button type="button" onClick={() => setShowCity(false)} className='twoButton border-orange-200 active:bg-orange-300'><BsX size={50} color='#ef4444' /></button>
+                            <button type="button" onClick={() => setShowCity(false)} className='twoButton border-orange-200 active:bg-orange-300'><BsX size={50} color='#ef4444' /></button>
                         )}
                         {selectedCity && (
                             <>
-                                <button type="button" onClick={() => setSelectedCity('')} className='twoButton border-orange-200 active:bg-orange-300'><BsArrowLeft size={50} color='#ef4444' /></button>
-                                <button type="button" className='twoButton border-orange-200 active:bg-orange-300'><BsCheck size={50} color='#ef4444' /></button>
+                                <button type="button" onClick={() => setSelectedCity('')} className='twoButton border-orange-200 active:bg-blue-300'><BsArrowLeft size={50} color='#ef4444' /></button>
+                                <button type="button" className='twoButton border-orange-200 active:bg-green-300'><BsCheck size={50} color='#ef4444' /></button>
                             </>
                         )}
                     </div>
