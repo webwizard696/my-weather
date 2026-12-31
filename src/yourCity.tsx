@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { BsCheck, BsX, BsArrowLeft } from 'react-icons/bs';
 
 function YourCity() {
 
@@ -45,7 +46,10 @@ const germanCities = [
 
             {showCity &&
                 <div className='w-2/5 h-[600px] p-12 fixed top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 bg-white rounded-2xl z-[2000] flex justify-between items-center flex-col gap-16'>
-                    <p className='text-3xl text-black font-bold'>Wähle deine Stadt</p>
+
+                    {!selectedCity && (
+                        <>
+                    <p className='text-4xl text-black font-bold'>Wähle deine Stadt</p>
 
                     <div className='w-[70%] h-screen flex justify-center items-start flex-wrap'>
                         <input
@@ -61,9 +65,30 @@ const germanCities = [
                                 {filterCities.length > 0 ? (
                                 filterCities.map((item) => (
                                 <li key={item} onClick={() => handle(item)} className="text-xl bg-[#777777]/25 text-black p-2.5 rounded-xl hover:bg-[#00bfff66] hover:shadow-[0_0_5px_5px_#00bfff]">{item}</li>
-                                ))) : (<li className="noResult">Keine Stadt gefunden</li>)
+                                ))) : (<li className='text-3xl text-red-400'>Keine Stadt gefunden!</li>)
                                 }
                             </ul>
+                        )}
+                    </div>
+                    </>
+                        )}
+
+                    {selectedCity && (
+                        <div className='w-full h-9/10 flex justify-center items-center gap-5 '>
+                            <p className='text-4xl text-black font-medium'>Deine Stadt:</p>
+                            <p className='text-4xl text-[#1a73e8] font-extrabold'>{selectedCity}</p>
+                        </div>
+                    )}
+
+                    <div className='w-9/10 h-auto flex justify-between items-center'>
+                        {!selectedCity && (
+                        <button type="button" onClick={() => setShowCity(false)} className='twoButton border-orange-200 active:bg-orange-300'><BsX size={50} color='#ef4444' /></button>
+                        )}
+                        {selectedCity && (
+                            <>
+                                <button type="button" onClick={() => setSelectedCity('')} className='twoButton border-orange-200 active:bg-orange-300'><BsArrowLeft size={50} color='#ef4444' /></button>
+                                <button type="button" className='twoButton border-orange-200 active:bg-orange-300'><BsCheck size={50} color='#ef4444' /></button>
+                            </>
                         )}
                     </div>
                 </div>
